@@ -1,0 +1,26 @@
+/* Kavach Extension Styles */
+.kavach-scam-alert {
+  border: 2px solid #ff4d4d !important;
+  box-shadow: 0 0 10px rgba(255, 77, 77, 0.5) !important;
+  border-radius: 8px !important;
+  animation: kavach-pulse-red 2s infinite;
+}
+
+.kavach-suspicious-alert {
+  border: 2px solid #ffcc00 !important;
+  box-shadow: 0 0 10px rgba(255, 204, 0, 0.5) !important;
+  border-radius: 8px !important;
+  animation: kavach-pulse-yellow 2s infinite;
+}
+
+@keyframes kavach-pulse-red {
+  0% { box-shadow: 0 0 0 0 rgba(255, 77, 77, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(255, 77, 77, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 77, 77, 0); }
+}
+
+@keyframes kavach-pulse-yellow {
+  0% { box-shadow: 0 0 0 0 rgba(255, 204, 0, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(255, 204, 0, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 204, 0, 0); }
+}

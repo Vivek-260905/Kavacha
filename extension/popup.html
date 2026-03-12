@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 300px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 16px;
+      margin: 0;
+      background-color: #0f172a;
+      color: white;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #1e293b;
+      padding-bottom: 12px;
+    }
+    .logo {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, #10b981, #059669);
+      border-radius: 8px;
+    }
+    h1 {
+      font-size: 18px;
+      margin: 0;
+      color: #10b981;
+    }
+    .status-card {
+      background: #1e293b;
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+    .status-icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+    .status-text {
+      font-weight: bold;
+      font-size: 16px;
+    }
+    .subtitle {
+      font-size: 12px;
+      color: #94a3b8;
+      margin-top: 4px;
+    }
+    .footer {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 11px;
+      color: #64748b;
+    }
+    button {
+      width: 100%;
+      background: #10b981;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 16px;
+    }
+    button:hover {
+      background: #059669;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo"></div>
+    <h1>Kavach Shield</h1>
+  </div>
+  
+  <div class="status-card">
+    <div class="status-icon">🛡️</div>
+    <div class="status-text">Shield is Active</div>
+    <div class="subtitle">Monitoring WhatsApp Web for Scams</div>
+    
+    <button id="openDashboard">Open Dashboard</button>
+  </div>
+
+  <div class="footer">
+    Kavach - Real-Time Scam Protection v1.0
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

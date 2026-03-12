@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Kavach - Real-Time Scam Shield",
+  "version": "1.0",
+  "description": "Protects you from scams and phishing on WhatsApp Web and other platforms in real-time.",
+  "permissions": [
+    "storage",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://web.whatsapp.com/*",
+    "http://localhost:5000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["contentScript.js"],
+      "css": ["contentScript.css"]
+    }
+  ]
+}
